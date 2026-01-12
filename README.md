@@ -1,4 +1,4 @@
-# Aerospace Engine Operational Regime Analusus & Remaining Useful Life (RUL)
+# Aerospace Engine Operational Regime Analysis & Remaining Useful Life (RUL)
 
 This project analyzes aircraft engine degradation dynamics using the NASA C-MAPSS dataset.
 The Objective is to infer latent operational regimes from multivariate sensor data, interpret these regimes geometrically in state space, and link system dynamics to Remaining Useful Life (RUL) in a continuous, physically meaninful way.
